@@ -1,0 +1,38 @@
+[
+  {
+    "id": "reorder-point-calculation",
+    "question": "A product sells 11 units per day, supplier lead time is 7 days, and we want 50 units of safety stock. At what stock level should we reorder?",
+    "expected_answer": "Reorder when stock reaches 127 units: (7 days × 11 units per day) + 50 safety-stock units. This leaves enough stock for demand during lead time plus the safety buffer.",
+    "relevant_pages": [24]
+  },
+  {
+    "id": "safety-stock-purpose",
+    "question": "What is safety stock for, and how much should we keep?",
+    "expected_answer": "Safety stock is backup inventory held to cover unexpected supply problems or changes in demand, balanced against carrying costs.",
+    "relevant_pages": [8]
+  },
+  {
+    "id": "forecasting-base-demand",
+    "question": "We sold 37 units of a product in the last 30 days. For a 30-day forecast, is 37 the base demand, and what should we adjust for?",
+    "expected_answer": "The base demand is 37 units, the product's current demand at the start of the forecast. It is a starting point, not the complete forecast; account for trends and variables that may affect future demand, including sales velocity and periods when the product was out of stock.",
+    "relevant_pages": [16]
+  },
+  {
+    "id": "inventory-types",
+    "question": "What are the common inventory types across production and operations?",
+    "expected_answer": "Common types include raw materials, work-in-progress, finished goods, maintenance repair and operations supplies, and packing materials.",
+    "relevant_pages": [12, 13, 14]
+  },
+  {
+    "id": "abc-analysis-priorities",
+    "question": "How does ABC analysis classify inventory, and which items should get the most attention?",
+    "expected_answer": "ABC analysis groups inventory by value: A items are the highest-value items (often about 20% of items generating 80% of sales or profits), B items sell regularly but have less value, and C items are the least valuable remainder. Prioritize A items to help prevent stockouts.",
+    "relevant_pages": [47]
+  },
+  {
+    "id": "inventory-valuation-methods",
+    "question": "Which inventory valuation methods can a retailer use, and what does FIFO assume?",
+    "expected_answer": "The three methods are First In, First Out (FIFO), Last In, First Out (LIFO), and Average Cost. FIFO assumes the inventory purchased first is sold first, so the oldest available stock is used to fulfill an order.",
+    "relevant_pages": [62]
+  }
+]
