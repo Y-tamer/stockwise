@@ -1,0 +1,175 @@
+{
+  "created_at": "2026-12-13T22:18:51.523462+00:00",
+  "judge": {
+    "provider": "Google Gemini",
+    "model": "gemini-3.5-flash-lite"
+  },
+  "thresholds": {
+    "faithfulness": 0.7,
+    "answer_relevancy": 0.7,
+    "contextual_precision": 0.7,
+    "contextual_recall": 0.7,
+    "contextual_relevancy": 0.7,
+    "answer_correctness": 0.7
+  },
+  "summary": {
+    "cases_requested": 1,
+    "completed_evaluations": 1,
+    "successful_evaluations": 0,
+    "failed_evaluations": 1,
+    "evaluation_errors": 0,
+    "average_evaluation_time_seconds": 76.60966479999843,
+    "average_case_total_seconds": 85.02415120000114
+  },
+  "aggregate_deepeval_scores": {
+    "faithfulness": {
+      "deepeval_metric": "FaithfulnessMetric",
+      "mean_score": 1.0,
+      "scored_cases": 1,
+      "threshold": 0.7
+    },
+    "answer_relevancy": {
+      "deepeval_metric": "AnswerRelevancyMetric",
+      "mean_score": 1.0,
+      "scored_cases": 1,
+      "threshold": 0.7
+    },
+    "contextual_precision": {
+      "deepeval_metric": "ContextualPrecisionMetric",
+      "mean_score": 1.0,
+      "scored_cases": 1,
+      "threshold": 0.7
+    },
+    "contextual_recall": {
+      "deepeval_metric": "ContextualRecallMetric",
+      "mean_score": 1.0,
+      "scored_cases": 1,
+      "threshold": 0.7
+    },
+    "contextual_relevancy": {
+      "deepeval_metric": "ContextualRelevancyMetric",
+      "mean_score": 0.3333333333333333,
+      "scored_cases": 1,
+      "threshold": 0.7
+    },
+    "answer_correctness": {
+      "deepeval_metric": "GEval (Answer Correctness)",
+      "mean_score": 1.0,
+      "scored_cases": 1,
+      "threshold": 0.7
+    }
+  },
+  "failed_test_cases": [
+    {
+      "id": "reorder-point-calculation",
+      "question": "A product sells 11 units per day, supplier lead time is 7 days, and we want 50 units of safety stock. At what stock level should we reorder?",
+      "failed_metrics": [
+        "contextual_relevancy"
+      ],
+      "reasons": {
+        "contextual_relevancy": "The score is 0.33 because while the context mentions a relevant 'reorder point of 127 units', it is largely diluted by irrelevant promotional text and definitions like 'Days of inventory outstanding (DIO) measures the typical number of days it takes for inventory to turn into sales' that do not help answer the specific reorder calculation."
+      },
+      "error": null
+    }
+  ],
+  "rows": [
+    {
+      "id": "reorder-point-calculation",
+      "question": "A product sells 11 units per day, supplier lead time is 7 days, and we want 50 units of safety stock. At what stock level should we reorder?",
+      "actual_output": "Based on the inventory management formula, the reorder point is calculated by multiplying the daily sales by the supplier lead time, and then adding the safety stock (*inventory-management-pdf.pdf*, page 23):\n\n$$\\text{Reorder Point} = (\\text{Lead Time} \\times \\text{Daily Sales}) + \\text{Safety Stock}$$\n\nUsing your numbers:\n* **Daily Sales:** 11 units per day\n* **Lead Time:** 7 days\n* **Safety Stock:** 50 units\n\n$$\\text{Reorder Point} = (7 \\times 11) + 50$$\n$$\\text{Reorder Point} = 77 + 50$$\n$$\\text{Reorder Point} = 127$$\n\nYou should reorder when your stock level drops to **127 units**.",
+      "expected_output": "Reorder when stock reaches 127 units: (7 days × 11 units per day) + 50 safety-stock units. This leaves enough stock for demand during lead time plus the safety buffer.",
+      "relevant_pages": [
+        24
+      ],
+      "retrieved_context": [
+        {
+          "source": "inventory-management-pdf.pdf",
+          "page_label": "24",
+          "text": "THE COMPLETE GUIDE TO INVENTORY MANAGEMENT ​23 For example: Imagine we typically sell 11 blue t-shirts each day. If we aim to always keep 50 in safety stock, and it usually takes seven days to receive and put away new inventory - then reorder point would look like this: Reorder point = (7 x 11) + 50 Reorder point = 77 + 50 Reorder point = 127 So a new purchase order needs to be created for our blue t-shirts as soon as inventory levels hit 127 units. How much new inventory to order We’ve covered when the best time is to place a new purchase order. Next comes the question, how much stock is best to order at one time? To answer this, there are several things to consider: ● Forecasted demand. ● Bulk buying discounts. ● Carrying/storage costs. ● Ordering costs. One option is to manually take these into account with your thought process each time you go about purchasing inventory. But we can also use a more scientific method known as economic order quantity (EOQ). Veeqo helps retail brands provide the best experience to their customers everywhere Click here to start your 14-day free trial today, or get in touch at sales@veeqo.com"
+        },
+        {
+          "source": "inventory-management-pdf.pdf",
+          "page_label": "23",
+          "text": "THE COMPLETE GUIDE TO INVENTORY MANAGEMENT ​22 When to order new inventory Dropshipping and JIT speak for themselves when it comes to placing a new purchase order - you do it as and when each sales order comes in. But most growing retailers will most likely be going down the bulk buying route. And this begs the question, when’s the right time to place a new bulk buy order? There are three methods to use: 1. Order pattern method​. This would involve simply making regular fixed purchases of the same amount. It’s perfect for retailers who know they’re sales numbers will rarely change, with a review taking place maybe 1-2 times a year. 2. Control rhythm method​. This would involve checking inventory at fixed intervals and purchasing inventory amounts that have been adjusted accordingly. It’s perfect for retailers that have a good grasp of their demand and inventory forecasting. 3. Reorder point method​. This involves reordering stock once it gets below a certain level, usually set via a calculation. It tends to work better for retailers with fewer products, and who aren’t reliant on bulk buying discounts from large purchase orders of multiple products at a time. Determining which method to use depends completely on how your business operates. For example: Order pattern method could be catastrophic if you have products that are highly seasonal or fluctuate in sales. But the reorder point method might not make sense if smaller, more regular purchase orders means you’d miss out on significant bulk buying discounts. Calculating reorder point Purchasing inventory based on reorder points is a very common method to use. In essence, an item’s reorder point needs to be as soon as its safety stock levels are hit. But we also need to make sure we don’t run out of stock in the time it takes for our new inventory to be delivered. So the lead time between ordering and receiving the order needs to be taken into account. Here’s the formula to use: Veeqo helps retail brands provide the best experience to their customers everywhere Click here to start your 14-day free trial today, or get in touch at sales@veeqo.com"
+        },
+        {
+          "source": "inventory-management-pdf.pdf",
+          "page_label": "8",
+          "text": "THE COMPLETE GUIDE TO INVENTORY MANAGEMENT ​7 It’s a great way to make decisions on future purchase quantities for a product or from a particular supplier. 3) Days of inventory outstanding (DIO) Days of inventory outstanding (DIO) measures the typical number of days it takes for inventory to turn into sales. It’s hard to draw insights from just one calculation. But you should look into typical industry standards, and also keep track of whether you are trending up or down as time goes on. 4) Safety stock Safety stock is the backup stock needed to meet unexpected supply problems and/or sudden changes in demand. Bear in mind that you want to have enough safety stock to meet demand. But not so much that increased carrying costs puts a strain on cash flow. Veeqo helps retail brands provide the best experience to their customers everywhere Click here to start your 14-day free trial today, or get in touch at sales@veeqo.com"
+        }
+      ],
+      "retrieved_pages": [
+        "24",
+        "23",
+        "8"
+      ],
+      "metrics": {
+        "faithfulness": {
+          "deepeval_metric": "FaithfulnessMetric",
+          "score": 1.0,
+          "threshold": 0.7,
+          "success": true,
+          "reason": "The score is 1.00 because the actual output is completely faithful to the retrieval context with no contradictions detected. Great job!",
+          "error": null,
+          "evaluation_seconds": 9.67309319999913
+        },
+        "answer_relevancy": {
+          "deepeval_metric": "AnswerRelevancyMetric",
+          "score": 1.0,
+          "threshold": 0.7,
+          "success": true,
+          "reason": "The score is 1.00 because the actual output directly and accurately addresses the input by calculating the correct reorder point without including any irrelevant statements.",
+          "error": null,
+          "evaluation_seconds": 8.022117299999081
+        },
+        "contextual_precision": {
+          "deepeval_metric": "ContextualPrecisionMetric",
+          "score": 1.0,
+          "threshold": 0.7,
+          "success": true,
+          "reason": "The score is 1.00 because the first retrieval context node is the only relevant one and is correctly ranked at the very top, perfectly providing the formula and example matching the input: 'Reorder point = (7 x 11) + 50 Reorder point = 77 + 50 Reorder point = 127'. Meanwhile, the irrelevant second retrieval context node, which discusses general methods for ordering inventory and mentions the reorder point method concept, but does not provide the specific calculation or numbers needed for the expected output, and the third retrieval context node, which defines safety stock and days of inventory outstanding, but does not contain the specific numbers or formula required to solve the reorder level calculation, are both properly ranked below it.",
+          "error": null,
+          "evaluation_seconds": 15.574066199998924
+        },
+        "contextual_recall": {
+          "deepeval_metric": "ContextualRecallMetric",
+          "score": 1.0,
+          "threshold": 0.7,
+          "success": true,
+          "reason": "The score is 1.00 because all sentences in the expected output are fully supported by node(s) in retrieval context, specifically the 1st node which accurately provides the reorder point calculation and safety buffer explanation.",
+          "error": null,
+          "evaluation_seconds": 15.8767069000005
+        },
+        "contextual_relevancy": {
+          "deepeval_metric": "ContextualRelevancyMetric",
+          "score": 0.3333333333333333,
+          "threshold": 0.7,
+          "success": false,
+          "reason": "The score is 0.33 because while the context mentions a relevant 'reorder point of 127 units', it is largely diluted by irrelevant promotional text and definitions like 'Days of inventory outstanding (DIO) measures the typical number of days it takes for inventory to turn into sales' that do not help answer the specific reorder calculation.",
+          "error": null,
+          "evaluation_seconds": 20.082663400000456
+        },
+        "answer_correctness": {
+          "deepeval_metric": "GEval (Answer Correctness)",
+          "score": 1.0,
+          "threshold": 0.7,
+          "success": true,
+          "reason": "The actual output correctly calculates the reorder point as 127 units, matching the expected output. It includes all important facts such as daily sales, lead time, and safety stock, while correctly performing the mathematical steps without any contradictions.",
+          "error": null,
+          "evaluation_seconds": 7.381017800000336
+        }
+      },
+      "completed": true,
+      "passed": false,
+      "failed_metrics": [
+        "contextual_relevancy"
+      ],
+      "retrieval_seconds": 4.498878599999443,
+      "generation_seconds": 3.912774399999762,
+      "evaluation_seconds": 76.60966479999843,
+      "case_total_seconds": 85.02415120000114
+    }
+  ],
+  "retrieval_metrics_note": "DeepEval answer/context scores are separate from Recall@K, Precision@K, MRR, and NDCG. Those retrieval metrics are saved by run_retrieval_benchmark.py.",
+  "note": "Scores are Gemini-judged estimates on this dataset; inspect per-case reasons and use human review for consequential conclusions."
+}

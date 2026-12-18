@@ -1,0 +1,356 @@
+{
+  "created_at": "2026-12-13T15:39:51.389900+00:00",
+  "baseline_version": "hybrid_bm25_dense_rrf",
+  "baseline_mean_latency_seconds": 1.679815625000174,
+  "scenarios": {
+    "new_query_cache_miss": {
+      "query": "reorder point trigger",
+      "retrieved_pages": [
+        9,
+        24,
+        23
+      ],
+      "request_wall_seconds": 0.3067783000005875,
+      "query_embedding_seconds": 0.2903224000001501,
+      "dense_retrieval_seconds": 0.00816109999868786,
+      "bm25_retrieval_seconds": 0.004481900001337635,
+      "rrf_seconds": 6.53000006423099e-05,
+      "parent_expansion_seconds": 2.4400000256719068e-05,
+      "total_retrieval_seconds": 0.30674630000066827,
+      "cache_status": "miss",
+      "cache_stats": {
+        "hits": 0,
+        "misses": 1,
+        "evictions": 0,
+        "size": 1,
+        "maxsize": 512,
+        "hit_rate": 0.0
+      },
+      "retrieval_branches_overlapped": false
+    },
+    "same_query_cache_hit": {
+      "query": "reorder point trigger",
+      "retrieved_pages": [
+        9,
+        24,
+        23
+      ],
+      "request_wall_seconds": 0.01256920000014361,
+      "query_embedding_seconds": 0.0,
+      "dense_retrieval_seconds": 0.0059779000002890825,
+      "bm25_retrieval_seconds": 0.004447899998922367,
+      "rrf_seconds": 5.839999903400894e-05,
+      "parent_expansion_seconds": 1.9299999621580355e-05,
+      "total_retrieval_seconds": 0.012543599999844446,
+      "cache_status": "hit",
+      "cache_stats": {
+        "hits": 1,
+        "misses": 1,
+        "evictions": 0,
+        "size": 1,
+        "maxsize": 512,
+        "hit_rate": 0.5
+      },
+      "retrieval_branches_overlapped": false
+    },
+    "different_query": {
+      "query": "safety stock purpose",
+      "retrieved_pages": [
+        8,
+        23,
+        14
+      ],
+      "request_wall_seconds": 0.3336083999984112,
+      "query_embedding_seconds": 0.32114030000047933,
+      "dense_retrieval_seconds": 0.006209899998793844,
+      "bm25_retrieval_seconds": 0.0043036000006395625,
+      "rrf_seconds": 0.00012029999925289303,
+      "parent_expansion_seconds": 2.2399999579647556e-05,
+      "total_retrieval_seconds": 0.33357470000009926,
+      "cache_status": "miss",
+      "cache_stats": {
+        "hits": 1,
+        "misses": 2,
+        "evictions": 0,
+        "size": 2,
+        "maxsize": 512,
+        "hit_rate": 0.3333333333333333
+      },
+      "retrieval_branches_overlapped": false
+    },
+    "four_concurrent_identical_requests": {
+      "requests": [
+        {
+          "query": "inventory forecasting definition",
+          "retrieved_pages": [
+            15,
+            19,
+            16
+          ],
+          "request_wall_seconds": 0.3438529000013659,
+          "query_embedding_seconds": 0.3284379999986413,
+          "dense_retrieval_seconds": 0.004999200000384008,
+          "bm25_retrieval_seconds": 0.0028602000002138084,
+          "rrf_seconds": 8.429999979853164e-05,
+          "parent_expansion_seconds": 2.6300000172341242e-05,
+          "total_retrieval_seconds": 0.34380940000119153,
+          "cache_status": "miss",
+          "cache_stats": {
+            "hits": 4,
+            "misses": 3,
+            "evictions": 0,
+            "size": 3,
+            "maxsize": 512,
+            "hit_rate": 0.5714285714285714
+          },
+          "retrieval_branches_overlapped": false
+        },
+        {
+          "query": "inventory forecasting definition",
+          "retrieved_pages": [
+            15,
+            19,
+            16
+          ],
+          "request_wall_seconds": 0.3512599000005139,
+          "query_embedding_seconds": 0.3284379999986413,
+          "dense_retrieval_seconds": 0.014811799999733921,
+          "bm25_retrieval_seconds": 0.004734199999802513,
+          "rrf_seconds": 3.769999966607429e-05,
+          "parent_expansion_seconds": 1.2000000424450263e-05,
+          "total_retrieval_seconds": 0.3512412999989465,
+          "cache_status": "coalesced",
+          "cache_stats": {
+            "hits": 4,
+            "misses": 3,
+            "evictions": 0,
+            "size": 3,
+            "maxsize": 512,
+            "hit_rate": 0.5714285714285714
+          },
+          "retrieval_branches_overlapped": false
+        },
+        {
+          "query": "inventory forecasting definition",
+          "retrieved_pages": [
+            15,
+            19,
+            16
+          ],
+          "request_wall_seconds": 0.34213069999896106,
+          "query_embedding_seconds": 0.3284379999986413,
+          "dense_retrieval_seconds": 0.0072106000006897375,
+          "bm25_retrieval_seconds": 0.002762500000244472,
+          "rrf_seconds": 6.740000026184134e-05,
+          "parent_expansion_seconds": 2.0400000721565448e-05,
+          "total_retrieval_seconds": 0.3421029000000999,
+          "cache_status": "coalesced",
+          "cache_stats": {
+            "hits": 4,
+            "misses": 3,
+            "evictions": 0,
+            "size": 3,
+            "maxsize": 512,
+            "hit_rate": 0.5714285714285714
+          },
+          "retrieval_branches_overlapped": false
+        },
+        {
+          "query": "inventory forecasting definition",
+          "retrieved_pages": [
+            15,
+            19,
+            16
+          ],
+          "request_wall_seconds": 0.3420090999989043,
+          "query_embedding_seconds": 0.3284379999986413,
+          "dense_retrieval_seconds": 0.007794000001013046,
+          "bm25_retrieval_seconds": 0.0031267000013031065,
+          "rrf_seconds": 5.3499999921768904e-05,
+          "parent_expansion_seconds": 1.8400000044493936e-05,
+          "total_retrieval_seconds": 0.3419842000002973,
+          "cache_status": "coalesced",
+          "cache_stats": {
+            "hits": 4,
+            "misses": 3,
+            "evictions": 0,
+            "size": 3,
+            "maxsize": 512,
+            "hit_rate": 0.5714285714285714
+          },
+          "retrieval_branches_overlapped": false
+        }
+      ],
+      "wall_seconds": 0.3551810999997542,
+      "retrieval_results_consistent": true,
+      "all_branches_overlapped": false,
+      "cache_statuses": [
+        "miss",
+        "coalesced",
+        "coalesced",
+        "coalesced"
+      ]
+    }
+  },
+  "evaluation": {
+    "mean_latency_seconds": 1.6529385250000814,
+    "aggregate_accuracy": {
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.5833333333333333,
+      "mrr": 1.0,
+      "ndcg_at_k": 0.9799301972870469
+    },
+    "results_consistent_with_baseline": {
+      "reorder-point-trigger": true,
+      "safety-stock-purpose": true,
+      "inventory-forecasting": true,
+      "inventory-types": true
+    },
+    "rows": [
+      {
+        "query": "reorder point trigger",
+        "retrieved_pages": [
+          9,
+          24,
+          23
+        ],
+        "request_wall_seconds": 5.583727799999906,
+        "query_embedding_seconds": 0.7316177000011521,
+        "dense_retrieval_seconds": 0.016436900001281174,
+        "bm25_retrieval_seconds": 5.387456100001145,
+        "rrf_seconds": 8.329999945999589e-05,
+        "parent_expansion_seconds": 7.650000043213367e-05,
+        "total_retrieval_seconds": 5.583554400000139,
+        "cache_status": "miss",
+        "cache_stats": {
+          "hits": 0,
+          "misses": 1,
+          "evictions": 0,
+          "size": 1,
+          "maxsize": 512,
+          "hit_rate": 0.0
+        },
+        "retrieval_branches_overlapped": true,
+        "id": "reorder-point-trigger",
+        "relevant_pages": [
+          9
+        ],
+        "recall_at_k": 1.0,
+        "precision_at_k": 0.3333333333333333,
+        "mrr": 1.0,
+        "ndcg_at_k": 1.0
+      },
+      {
+        "query": "safety stock purpose",
+        "retrieved_pages": [
+          8,
+          23,
+          14
+        ],
+        "request_wall_seconds": 0.3926138999995601,
+        "query_embedding_seconds": 0.3801120999996783,
+        "dense_retrieval_seconds": 0.007497399999920162,
+        "bm25_retrieval_seconds": 0.0030380000007426133,
+        "rrf_seconds": 0.00010680000013962854,
+        "parent_expansion_seconds": 3.219999962311704e-05,
+        "total_retrieval_seconds": 0.39257220000035886,
+        "cache_status": "miss",
+        "cache_stats": {
+          "hits": 0,
+          "misses": 2,
+          "evictions": 0,
+          "size": 2,
+          "maxsize": 512,
+          "hit_rate": 0.0
+        },
+        "retrieval_branches_overlapped": false,
+        "id": "safety-stock-purpose",
+        "relevant_pages": [
+          8
+        ],
+        "recall_at_k": 1.0,
+        "precision_at_k": 0.3333333333333333,
+        "mrr": 1.0,
+        "ndcg_at_k": 1.0
+      },
+      {
+        "query": "inventory forecasting definition",
+        "retrieved_pages": [
+          15,
+          19,
+          16
+        ],
+        "request_wall_seconds": 0.334405899999183,
+        "query_embedding_seconds": 0.31914039999901433,
+        "dense_retrieval_seconds": 0.006741999999576365,
+        "bm25_retrieval_seconds": 0.006323399999018875,
+        "rrf_seconds": 6.490000123449136e-05,
+        "parent_expansion_seconds": 1.8799999452312477e-05,
+        "total_retrieval_seconds": 0.3343769999992219,
+        "cache_status": "miss",
+        "cache_stats": {
+          "hits": 0,
+          "misses": 3,
+          "evictions": 0,
+          "size": 3,
+          "maxsize": 512,
+          "hit_rate": 0.0
+        },
+        "retrieval_branches_overlapped": false,
+        "id": "inventory-forecasting",
+        "relevant_pages": [
+          15,
+          16
+        ],
+        "recall_at_k": 1.0,
+        "precision_at_k": 0.6666666666666666,
+        "mrr": 1.0,
+        "ndcg_at_k": 0.9197207891481876
+      },
+      {
+        "query": "types of inventory",
+        "retrieved_pages": [
+          12,
+          13,
+          14
+        ],
+        "request_wall_seconds": 0.30130239999925834,
+        "query_embedding_seconds": 0.28869250000025204,
+        "dense_retrieval_seconds": 0.005872900001122616,
+        "bm25_retrieval_seconds": 0.0049148999987664865,
+        "rrf_seconds": 0.00012729999980365392,
+        "parent_expansion_seconds": 3.070000093430281e-05,
+        "total_retrieval_seconds": 0.3012505000006058,
+        "cache_status": "miss",
+        "cache_stats": {
+          "hits": 0,
+          "misses": 4,
+          "evictions": 0,
+          "size": 4,
+          "maxsize": 512,
+          "hit_rate": 0.0
+        },
+        "retrieval_branches_overlapped": false,
+        "id": "inventory-types",
+        "relevant_pages": [
+          12,
+          13,
+          14
+        ],
+        "recall_at_k": 1.0,
+        "precision_at_k": 1.0,
+        "mrr": 1.0,
+        "ndcg_at_k": 1.0
+      }
+    ]
+  },
+  "query_embedding_cache": {
+    "hits": 4,
+    "misses": 3,
+    "evictions": 0,
+    "size": 3,
+    "maxsize": 512,
+    "hit_rate": 0.5714285714285714
+  },
+  "note": "Provider embedding time is recorded on cache misses; cache hits report 0 seconds and no embedding API call."
+}

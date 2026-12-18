@@ -1,0 +1,97 @@
+{
+  "version": "hybrid_bm25_dense_rrf",
+  "created_at": "2026-12-13T15:15:54.790800+00:00",
+  "dataset": "dataset.json",
+  "collection": "inventory_documents_clean",
+  "k": 3,
+  "aggregate": {
+    "recall_at_k": 1.0,
+    "precision_at_k": 0.5833333333333333,
+    "mrr": 1.0,
+    "ndcg_at_k": 0.9799301972870469,
+    "latency_seconds": 1.679815625000174
+  },
+  "mean_latency_seconds": 1.679815625000174,
+  "rows": [
+    {
+      "id": "reorder-point-trigger",
+      "question": "reorder point trigger",
+      "relevant_pages": [
+        9
+      ],
+      "retrieved_pages": [
+        9,
+        24,
+        23
+      ],
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr": 1.0,
+      "ndcg_at_k": 1.0,
+      "latency_seconds": 5.600818500000969,
+      "token_usage": null,
+      "estimated_cost_usd": null
+    },
+    {
+      "id": "safety-stock-purpose",
+      "question": "safety stock purpose",
+      "relevant_pages": [
+        8
+      ],
+      "retrieved_pages": [
+        8,
+        23,
+        14
+      ],
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr": 1.0,
+      "ndcg_at_k": 1.0,
+      "latency_seconds": 0.40071050000005926,
+      "token_usage": null,
+      "estimated_cost_usd": null
+    },
+    {
+      "id": "inventory-forecasting",
+      "question": "inventory forecasting definition",
+      "relevant_pages": [
+        15,
+        16
+      ],
+      "retrieved_pages": [
+        15,
+        19,
+        16
+      ],
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.6666666666666666,
+      "mrr": 1.0,
+      "ndcg_at_k": 0.9197207891481876,
+      "latency_seconds": 0.3052943000002415,
+      "token_usage": null,
+      "estimated_cost_usd": null
+    },
+    {
+      "id": "inventory-types",
+      "question": "types of inventory",
+      "relevant_pages": [
+        12,
+        13,
+        14
+      ],
+      "retrieved_pages": [
+        12,
+        13,
+        14
+      ],
+      "recall_at_k": 1.0,
+      "precision_at_k": 1.0,
+      "mrr": 1.0,
+      "ndcg_at_k": 1.0,
+      "latency_seconds": 0.4124391999994259,
+      "token_usage": null,
+      "estimated_cost_usd": null
+    }
+  ],
+  "note": "Embedding provider calls were made, but token usage and cost were not exposed by the current client/configuration."
+}

@@ -1,0 +1,136 @@
+{
+  "version": "hybrid_bm25_dense_rrf",
+  "created_at": "2026-12-13T15:36:54.353379+00:00",
+  "dataset": "dataset.json",
+  "collection": "inventory_documents_clean",
+  "k": 3,
+  "aggregate": {
+    "recall_at_k": 1.0,
+    "precision_at_k": 0.5833333333333333,
+    "mrr": 1.0,
+    "ndcg_at_k": 0.9799301972870469,
+    "latency_seconds": 1.5382689499997468
+  },
+  "mean_latency_seconds": 1.5382689499997468,
+  "timing_aggregate": {
+    "query_embedding_seconds": 0.4162875500001064,
+    "dense_retrieval_seconds": 0.008728725000764825,
+    "bm25_retrieval_seconds": 1.289761599999565,
+    "rrf_seconds": 0.00010157500037166756,
+    "retrieval_branches_overlapped": 0.25
+  },
+  "rows": [
+    {
+      "id": "reorder-point-trigger",
+      "question": "reorder point trigger",
+      "relevant_pages": [
+        9
+      ],
+      "retrieved_pages": [
+        9,
+        24,
+        23
+      ],
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr": 1.0,
+      "ndcg_at_k": 1.0,
+      "latency_seconds": 5.14910559999953,
+      "query_embedding_seconds": 0.6988750000000437,
+      "dense_retrieval_seconds": 0.014269000001149834,
+      "bm25_retrieval_seconds": 5.147484299999633,
+      "rrf_seconds": 5.48999996681232e-05,
+      "cache_status": "miss",
+      "retrieval_branches_overlapped": true,
+      "token_usage": null,
+      "estimated_cost_usd": null
+    },
+    {
+      "id": "safety-stock-purpose",
+      "question": "safety stock purpose",
+      "relevant_pages": [
+        8
+      ],
+      "retrieved_pages": [
+        8,
+        23,
+        14
+      ],
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.3333333333333333,
+      "mrr": 1.0,
+      "ndcg_at_k": 1.0,
+      "latency_seconds": 0.31396370000038587,
+      "query_embedding_seconds": 0.3022662000003038,
+      "dense_retrieval_seconds": 0.0074842000012722565,
+      "bm25_retrieval_seconds": 0.0027377000005799346,
+      "rrf_seconds": 0.00013749999925494194,
+      "cache_status": "miss",
+      "retrieval_branches_overlapped": false,
+      "token_usage": null,
+      "estimated_cost_usd": null
+    },
+    {
+      "id": "inventory-forecasting",
+      "question": "inventory forecasting definition",
+      "relevant_pages": [
+        15,
+        16
+      ],
+      "retrieved_pages": [
+        15,
+        19,
+        16
+      ],
+      "recall_at_k": 1.0,
+      "precision_at_k": 0.6666666666666666,
+      "mrr": 1.0,
+      "ndcg_at_k": 0.9197207891481876,
+      "latency_seconds": 0.3606430999989243,
+      "query_embedding_seconds": 0.3466791999999259,
+      "dense_retrieval_seconds": 0.006322299999737879,
+      "bm25_retrieval_seconds": 0.005420799998319126,
+      "rrf_seconds": 9.310000132245477e-05,
+      "cache_status": "miss",
+      "retrieval_branches_overlapped": false,
+      "token_usage": null,
+      "estimated_cost_usd": null
+    },
+    {
+      "id": "inventory-types",
+      "question": "types of inventory",
+      "relevant_pages": [
+        12,
+        13,
+        14
+      ],
+      "retrieved_pages": [
+        12,
+        13,
+        14
+      ],
+      "recall_at_k": 1.0,
+      "precision_at_k": 1.0,
+      "mrr": 1.0,
+      "ndcg_at_k": 1.0,
+      "latency_seconds": 0.3293634000001475,
+      "query_embedding_seconds": 0.3173298000001523,
+      "dense_retrieval_seconds": 0.006839400000899332,
+      "bm25_retrieval_seconds": 0.0034035999997286126,
+      "rrf_seconds": 0.00012080000124115031,
+      "cache_status": "miss",
+      "retrieval_branches_overlapped": false,
+      "token_usage": null,
+      "estimated_cost_usd": null
+    }
+  ],
+  "query_embedding_cache": {
+    "hits": 0,
+    "misses": 4,
+    "evictions": 0,
+    "size": 4,
+    "maxsize": 512,
+    "hit_rate": 0.0
+  },
+  "note": "Embedding provider calls were made, but token usage and cost were not exposed by the current client/configuration."
+}

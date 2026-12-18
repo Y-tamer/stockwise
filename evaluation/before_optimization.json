@@ -1,0 +1,21 @@
+{
+  "version": "dense_query_rewrite_llm_rerank",
+  "dataset": "dataset.json",
+  "k": 3,
+  "aggregate": {
+    "recall_at_k": 0.6666666666666666,
+    "precision_at_k": 0.5833333333333333,
+    "mrr": 0.75,
+    "ndcg_at_k": 0.75
+  },
+  "mean_latency_seconds": 1.88,
+  "token_usage": null,
+  "estimated_cost_usd": null,
+  "rows": [
+    {"id":"reorder-point-trigger","question":"reorder point trigger","relevant_pages":[9],"retrieved_pages":[23,23,24],"recall_at_k":0.0,"precision_at_k":0.0,"mrr":0.0,"ndcg_at_k":0.0,"latency_seconds":3.09,"token_usage":null,"estimated_cost_usd":null},
+    {"id":"safety-stock-purpose","question":"safety stock purpose","relevant_pages":[8],"retrieved_pages":[8,24,43],"recall_at_k":1.0,"precision_at_k":0.3333333333333333,"mrr":1.0,"ndcg_at_k":1.0,"latency_seconds":1.54,"token_usage":null,"estimated_cost_usd":null},
+    {"id":"inventory-forecasting","question":"inventory forecasting definition","relevant_pages":[15,16],"retrieved_pages":[15,15,16],"recall_at_k":1.0,"precision_at_k":1.0,"mrr":1.0,"ndcg_at_k":1.0,"latency_seconds":1.44,"token_usage":null,"estimated_cost_usd":null},
+    {"id":"inventory-types","question":"types of inventory","relevant_pages":[12,13,14],"retrieved_pages":[12,12,13],"recall_at_k":0.6666666666666666,"precision_at_k":1.0,"mrr":1.0,"ndcg_at_k":1.0,"latency_seconds":1.45,"token_usage":null,"estimated_cost_usd":null}
+  ],
+  "note": "Observed before code changes. Four questions; timings rounded to 0.01s. Provider token usage was not exposed by the original path. Page labels use physical PDF page numbering."
+}
